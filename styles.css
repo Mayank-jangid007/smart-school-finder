@@ -1,0 +1,163 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: #f0f4fe;
+  color: #1c2430;
+}
+
+.page { min-height: 100vh; }
+
+/* Deep blue hero, similar to the GoSuper website style. */
+.header {
+  background: #1e3e8d;
+  color: #fff;
+  padding: 22px 0 64px;
+}
+
+.header-inner, .content {
+  width: min(1160px, 92%);
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  font-weight: 800;
+}
+
+.topbar span { font-weight: 600; opacity: 0.9; }
+
+.hero { max-width: 760px; padding-top: 52px; }
+
+.eyebrow {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background: #fff;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+.header .subtitle {
+  margin: 18px 0 0;
+  font-size: 19px;
+  line-height: 1.55;
+  color: #dbe6ff;
+}
+
+.content { padding: 34px 0 36px; }
+
+.card {
+  background: #fff;
+  border: 1px solid #dbe4f5;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  align-items: end;
+  margin-top: -58px;
+}
+
+label { display: grid; gap: 8px; font-weight: 700; }
+
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #bfcdea;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 16px;
+}
+
+button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  min-width: 240px;
+  padding: 15px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: #284ca5;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover { background: #1e3e8d; }
+
+.results { margin-top: 38px; }
+.results h2 { font-size: 32px; letter-spacing: -0.5px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.school-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rank { font-size: 24px; font-weight: 800; color: #284ca5; }
+.score {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #e7eeff;
+  color: #1e3e8d;
+  font-weight: 800;
+}
+
+.school h3 { margin: 16px 0 6px; font-size: 22px; }
+.school p { color: #5b6675; margin: 5px 0; }
+.fee { color: #1c2430 !important; font-size: 20px; font-weight: 800; }
+.school ul { padding-left: 20px; line-height: 1.7; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.tags span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f0f4fe;
+  color: #284ca5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 38px;
+  text-align: center;
+  color: #667085;
+  font-size: 14px;
+}
+
+@media (max-width: 760px) {
+  .form, .grid { grid-template-columns: 1fr; }
+  .hero { padding-top: 36px; }
+  button { width: 100%; }
+}
